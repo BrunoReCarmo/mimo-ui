@@ -1,0 +1,41 @@
+.tooltip {
+  position: relative;
+
+  &__text {
+    position: absolute;
+    color: $text-color;
+    background-color: $background-color;
+
+    &--outline {
+      border: 1px solid $border-color;
+    }
+
+    &--top {
+      top: -100%;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    &--bottom {
+      bottom: -100%;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    &--left {
+      top: -100%;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    &--right {
+      top: -100%;
+      right: 50%;
+      transform: translateX(50%);
+    }
+  }
+
+  &__children {
+    position: relative;
+  }
+}
