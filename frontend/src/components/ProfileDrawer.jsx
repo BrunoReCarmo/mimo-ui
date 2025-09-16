@@ -77,8 +77,8 @@ const ProfileDrawer = ({ isOpen, onClose }) => {
             <div 
               className={styles.selector}
               style={{
-                left: `${tabs.findIndex(tab => tab.id === activeTab) * 25}%`,
-                width: '25%'
+                left: `${tabs.findIndex(tab => tab.id === activeTab) * 33.33}%`,
+                width: '33.33%'
               }}
             />
           </div>
