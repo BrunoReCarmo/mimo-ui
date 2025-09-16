@@ -67,10 +67,30 @@ export const mockData = {
   ],
   
   user: {
-    name: "John Doe",
-    email: "john.doe@example.com",
+    name: "Testing One",
+    handle: "User_4Y5SZz",
+    email: "testing.one@example.com",
     balance: "₹12,500.00",
     level: "Silver",
-    memberSince: "Jan 2024"
-  }
+    memberSince: "Jan 2024",
+    followers: 0,
+    following: 0
+  },
+  
+  sportMedals: [
+    { title: "Cricket bets", progress: 15, type: "progress" },
+    { title: "Football bets", progress: 15, type: "progress" },
+    { title: "Basketball bets", progress: 15, type: "progress" },
+    { title: "Consecutive wins", milestones: 3, type: "milestones" },
+    { title: "Combo picks", milestones: 4, type: "milestones" }
+  ],
+  
+  casinoMedals: [
+    { multiplier: "x25" },
+    { multiplier: "x50" },
+    { multiplier: "x100" },
+    { multiplier: "x50" },
+    { multiplier: "x100" },
+    { multiplier: "x500" }
+  ]
 };
