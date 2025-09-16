@@ -36,7 +36,6 @@ const ProfileDrawer = ({ isOpen, onClose }) => {
   const tabs = [
     { id: 'account', label: 'Account', icon: User },
     { id: 'profile', label: 'Profile', icon: UserCircle },
-    { id: 'sports', label: 'Sports', icon: Trophy },
     { id: 'casino', label: 'Casino', icon: Gamepad2 }
   ];
 
