@@ -45,8 +45,6 @@ const ProfileDrawer = ({ isOpen, onClose }) => {
         return <AccountContent />;
       case 'profile':
         return <ProfileContent />;
-      case 'sports':
-        return <SportsContent />;
       case 'casino':
         return <CasinoContent />;
       default:
