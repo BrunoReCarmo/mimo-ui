@@ -282,15 +282,6 @@ const ProfileContent = () => {
   );
 };
 
-const SportsContent = () => (
-  <div className={styles.tabContent}>
-    <div className={styles.section}>
-      <h3 className={styles.sectionTitle}>Sports Betting</h3>
-      <p className={styles.placeholder}>Sports content coming soon...</p>
-    </div>
-  </div>
-);
-
 const CasinoContent = () => (
   <div className={styles.tabContent}>
     <div className={styles.section}>
