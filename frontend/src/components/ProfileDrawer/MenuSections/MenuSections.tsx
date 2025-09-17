@@ -1,6 +1,6 @@
 import React from 'react';
-import MenuList from '../MenuList/MenuList';
-import LeaderboardSection from '../LeaderboardSection/LeaderboardSection';
+import MenuList from '../MenuList/MenuList.tsx';
+import LeaderboardSection from '../LeaderboardSection/LeaderboardSection.tsx';
 import { mockData } from '../../../data/mock.ts';
 import styles from './styles.module.scss';
 
