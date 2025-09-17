@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faTimes } from '@fortawesome/free-solid-svg-icons';
-import TabNavigation from './TabNavigation/TabNavigation';
-import AccountContent from './AccountContent/AccountContent';
-import ProfileContent from './ProfileContent/ProfileContent';
-import CasinoContent from './CasinoContent/CasinoContent';
+import TabNavigation from './TabNavigation/TabNavigation.tsx';
+import AccountContent from './AccountContent/AccountContent.tsx';
+import ProfileContent from './ProfileContent/ProfileContent.tsx';
+import CasinoContent from './CasinoContent/CasinoContent.tsx';
 import styles from './styles.module.scss';
 
 interface ProfileDrawerProps {
