@@ -3,7 +3,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { 
   faCreditCard, 
   faMoneyBillWave, 
-  faBitcoin, 
+  faBitcoinSign, 
   faTimes, 
   faBullseye, 
   faHistory, 
