@@ -1,0 +1,43 @@
+// Performance Card Styles
+.performanceSection {
+  margin-bottom: 24px;
+}
+
+.performanceCard {
+  padding: 0;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.performanceContent {
+  padding: 16px;
+}
+
+.cardTopLine {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.cardTitle {
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.cardBottomLine {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cardMetric {
+  font-size: 18px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.cardArrow {
+  color: #9ca3af;
+}
