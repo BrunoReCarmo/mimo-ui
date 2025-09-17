@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
-import ProfileHeader from '../ProfileHeader/ProfileHeader';
-import SubTabNavigation from '../SubTabNavigation/SubTabNavigation';
-import InsightsContent from '../InsightsContent/InsightsContent';
-import BetsContent from '../BetsContent/BetsContent';
+import ProfileHeader from '../ProfileHeader/ProfileHeader.tsx';
+import SubTabNavigation from '../SubTabNavigation/SubTabNavigation.tsx';
+import InsightsContent from '../InsightsContent/InsightsContent.tsx';
+import BetsContent from '../BetsContent/BetsContent.tsx';
 import styles from './styles.module.scss';
 
 const ProfileContent: React.FC = () => {
