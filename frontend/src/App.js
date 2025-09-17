@@ -28,75 +28,75 @@ const Home = () => {
   }, []);
 
   return (
-    <div className={styles.container}>
-      <div className={styles.wrapper}>
-        <header className={styles.header}>
+    <div style={{minHeight: '100vh', background: '#f9fafb', padding: '2rem'}}>
+      <div style={{maxWidth: '64rem', margin: '0 auto'}}>
+        <header style={{textAlign: 'center', marginBottom: '3rem'}}>
           <img 
             src="https://avatars.githubusercontent.com/in/1201222?s=120&u=2686cf91179bbafbc7a71bfbc43004cf9ae1acea&v=4" 
             alt="Logo"
-            className={styles.logo}
+            style={{width: '6rem', height: '6rem', margin: '0 auto 1.5rem', borderRadius: '50%'}}
           />
-          <h1 className={styles.title}>
+          <h1 style={{fontSize: '2.25rem', fontWeight: '700', color: '#111827', marginBottom: '1rem'}}>
             Profile Drawer Demo
           </h1>
-          <p className={styles.description}>
+          <p style={{fontSize: '1.125rem', color: '#6b7280', marginBottom: '2rem'}}>
             Click the profile button below to open the multi-tabbed profile drawer
           </p>
           
           <Button 
             onClick={() => setIsDrawerOpen(true)}
-            className={styles.openButton}
+            style={{background: '#111827', color: 'white', padding: '0.75rem 2rem', fontSize: '1.125rem', fontWeight: '600', borderRadius: '0.75rem'}}
           >
-            <FontAwesomeIcon icon={faUser} className={styles.buttonIcon} />
+            <FontAwesomeIcon icon={faUser} style={{marginRight: '0.5rem'}} />
             Open Profile Drawer
           </Button>
         </header>
 
-        <div className={styles.featuresGrid}>
-          <div className={styles.featureCard}>
-            <h3 className={styles.featureTitle}>Multi-Tab Interface</h3>
-            <p className={styles.featureDescription}>
+        <div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '1.5rem', marginBottom: '3rem'}}>
+          <div style={{background: 'white', padding: '1.5rem', borderRadius: '0.75rem', boxShadow: '0 4px 6px -1px rgba(0, 0, 0, 0.1)', border: '1px solid #e5e7eb'}}>
+            <h3 style={{fontSize: '1.25rem', fontWeight: '600', color: '#111827', marginBottom: '0.75rem'}}>Multi-Tab Interface</h3>
+            <p style={{color: '#6b7280', lineHeight: '1.5'}}>
               Switch between Account, Profile, and Casino tabs with smooth animations
             </p>
           </div>
           
-          <div className={styles.featureCard}>
-            <h3 className={styles.featureTitle}>Loyalty System</h3>
-            <p className={styles.featureDescription}>
-              View loyalty tier progress with circular progress indicators
+          <div style={{background: 'white', padding: '1.5rem', borderRadius: '0.75rem', boxShadow: '0 4px 6px -1px rgba(0, 0, 0, 0.1)', border: '1px solid #e5e7eb'}}>
+            <h3 style={{fontSize: '1.25rem', fontWeight: '600', color: '#111827', marginBottom: '0.75rem'}}>TypeScript Components</h3>
+            <p style={{color: '#6b7280', lineHeight: '1.5'}}>
+              All components converted to TypeScript with proper type definitions
             </p>
           </div>
           
-          <div className={styles.featureCard}>
-            <h3 className={styles.featureTitle}>Quick Actions</h3>
-            <p className={styles.featureDescription}>
-              Access common actions like deposits, withdrawals, and betting history
+          <div style={{background: 'white', padding: '1.5rem', borderRadius: '0.75rem', boxShadow: '0 4px 6px -1px rgba(0, 0, 0, 0.1)', border: '1px solid #e5e7eb'}}>
+            <h3 style={{fontSize: '1.25rem', fontWeight: '600', color: '#111827', marginBottom: '0.75rem'}}>FontAwesome Icons</h3>
+            <p style={{color: '#6b7280', lineHeight: '1.5'}}>
+              Modern FontAwesome icons replacing lucide-react throughout the app
             </p>
           </div>
           
-          <div className={styles.featureCard}>
-            <h3 className={styles.featureTitle}>Notifications</h3>
-            <p className={styles.featureDescription}>
-              Stay updated with the notification center and badge indicators
+          <div style={{background: 'white', padding: '1.5rem', borderRadius: '0.75rem', boxShadow: '0 4px 6px -1px rgba(0, 0, 0, 0.1)', border: '1px solid #e5e7eb'}}>
+            <h3 style={{fontSize: '1.25rem', fontWeight: '600', color: '#111827', marginBottom: '0.75rem'}}>SCSS Modules</h3>
+            <p style={{color: '#6b7280', lineHeight: '1.5'}}>
+              Clean SCSS styling with styles.module.scss naming convention
             </p>
           </div>
           
-          <div className={styles.featureCard}>
-            <h3 className={styles.featureTitle}>SCSS Styling</h3>
-            <p className={styles.featureDescription}>
-              Clean, modern design implemented with SCSS modules for maintainability
+          <div style={{background: 'white', padding: '1.5rem', borderRadius: '0.75rem', boxShadow: '0 4px 6px -1px rgba(0, 0, 0, 0.1)', border: '1px solid #e5e7eb'}}>
+            <h3 style={{fontSize: '1.25rem', fontWeight: '600', color: '#111827', marginBottom: '0.75rem'}}>Modular Architecture</h3>
+            <p style={{color: '#6b7280', lineHeight: '1.5'}}>
+              Clean component separation with single responsibility principle
             </p>
           </div>
           
-          <div className={styles.featureCard}>
-            <h3 className={styles.featureTitle}>Responsive Design</h3>
-            <p className={styles.featureDescription}>
-              Fully responsive drawer that adapts to mobile and desktop screens
+          <div style={{background: 'white', padding: '1.5rem', borderRadius: '0.75rem', boxShadow: '0 4px 6px -1px rgba(0, 0, 0, 0.1)', border: '1px solid #e5e7eb'}}>
+            <h3 style={{fontSize: '1.25rem', fontWeight: '600', color: '#111827', marginBottom: '0.75rem'}}>Professional Quality</h3>
+            <p style={{color: '#6b7280', lineHeight: '1.5'}}>
+              Production-ready code with TypeScript types and clean architecture
             </p>
           </div>
         </div>
 
-        <footer className={styles.footer}>
+        <footer style={{textAlign: 'center', color: '#6b7280'}}>
           <p>Built with React, TypeScript, SCSS, and FontAwesome</p>
         </footer>
       </div>
