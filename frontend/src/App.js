@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import "./App.css";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import axios from "axios";
-import ProfileDrawer from "./components/ProfileDrawer/ProfileDrawer";
+import ProfileDrawer from "./components/ProfileDrawer/ProfileDrawer.tsx";
 import { Button } from "./components/ui/button";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faUser } from '@fortawesome/free-solid-svg-icons';
