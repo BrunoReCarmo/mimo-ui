@@ -7,7 +7,7 @@ import {
   faGift,
   faChevronRight
 } from '@fortawesome/free-solid-svg-icons';
-import { mockData } from '../../../data/mock';
+import { mockData } from '../../../data/mock.ts';
 import styles from './styles.module.scss';
 
 const CasinoContent: React.FC = () => {

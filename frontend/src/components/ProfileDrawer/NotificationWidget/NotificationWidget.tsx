@@ -1,7 +1,7 @@
 import React from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faBell, faChevronRight } from '@fortawesome/free-solid-svg-icons';
-import { mockData } from '../../../data/mock';
+import { mockData } from '../../../data/mock.ts';
 import styles from './styles.module.scss';
 
 const NotificationWidget: React.FC = () => {
