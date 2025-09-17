@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import "./App.css";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import axios from "axios";
-import ProfileDrawer from "./components/ProfileDrawer";
+import ProfileDrawer from "./components/ProfileDrawer/ProfileDrawer";
 import { Button } from "./components/ui/button";
 import { User } from "lucide-react";
 
