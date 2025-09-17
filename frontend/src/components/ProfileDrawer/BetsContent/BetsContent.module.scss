@@ -1,0 +1,27 @@
+// Bets Content Styles
+.betsContent {
+  padding: 16px;
+}
+
+.section {
+  margin-bottom: 24px;
+  
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.sectionTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 12px;
+}
+
+.placeholder {
+  font-size: 14px;
+  color: #6b7280;
+  text-align: center;
+  padding: 40px 20px;
+  font-style: italic;
+}
