@@ -1,5 +1,7 @@
 // Mock data for Profile Drawer
-export const mockData = {
+import { MockData } from '../types';
+
+export const mockData: MockData = {
   loyalty: {
     tierName: "12th Man",
     progress: "Play to unlock level 1",
