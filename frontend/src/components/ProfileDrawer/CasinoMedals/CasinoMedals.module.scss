@@ -1,0 +1,87 @@
+// Casino Medals Styles
+.achievementSection {
+  margin-bottom: 24px;
+}
+
+.sectionHeader {
+  margin-bottom: 16px;
+}
+
+.achievementTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.achievementContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  gap: 16px;
+}
+
+.casinoMedalCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.medalImageWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+  border-radius: 50%;
+  margin-bottom: 8px;
+}
+
+.medalIcon {
+  color: #9ca3af;
+}
+
+.medalMultiplier {
+  position: absolute;
+  font-size: 11px;
+  font-weight: 600;
+  color: #6b7280;
+}
+
+.medalStatus {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  width: 20px;
+  height: 20px;
+  background: #6b7280;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.casinoIcon {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  color: #9ca3af;
+}
+
+// Responsive Design
+@media (max-width: 768px) {
+  .achievementContainer {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+  
+  .medalImageWrapper {
+    width: 50px;
+    height: 50px;
+  }
+}
