@@ -27,8 +27,8 @@ const Home = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-gray-50 p-8">
-      <div className="max-w-4xl mx-auto">
+    <div className={styles.container}>
+      <div className={styles.wrapper}>
         <header className={styles.header}>
           <img 
             src="https://avatars.githubusercontent.com/in/1201222?s=120&u=2686cf91179bbafbc7a71bfbc43004cf9ae1acea&v=4" 
