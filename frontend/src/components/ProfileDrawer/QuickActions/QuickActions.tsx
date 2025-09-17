@@ -18,7 +18,7 @@ const QuickActions: React.FC = () => {
     const iconMap: { [key: string]: any } = {
       deposit: faCreditCard,
       withdraw: faMoneyBillWave,
-      crypto: faBitcoin,
+      crypto: faBitcoinSign,
       cancel: faTimes,
       bets: faBullseye,
       history: faHistory,
