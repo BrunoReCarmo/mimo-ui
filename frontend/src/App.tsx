@@ -4,8 +4,9 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import axios from "axios";
 import ProfileDrawer from "./components/ProfileDrawer/ProfileDrawer";
 import { Button } from "./components/ui/button";
-import { User } from "lucide-react";
-import styles from "./App.module.scss";
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faUser } from '@fortawesome/free-solid-svg-icons';
+import styles from "./styles.module.scss";
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
