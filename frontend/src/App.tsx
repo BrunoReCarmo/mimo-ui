@@ -47,7 +47,7 @@ const Home = () => {
             onClick={() => setIsDrawerOpen(true)}
             className={styles.openButton}
           >
-            <User className={styles.buttonIcon} size={24} />
+            <FontAwesomeIcon icon={faUser} className={styles.buttonIcon} />
             Open Profile Drawer
           </Button>
         </header>
