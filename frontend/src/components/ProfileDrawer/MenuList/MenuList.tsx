@@ -12,7 +12,7 @@ import {
   faComments, 
   faSignOutAlt
 } from '@fortawesome/free-solid-svg-icons';
-import { MenuItem } from '../../../types';
+import { MenuItem } from '../../../types/index.ts';
 import styles from './styles.module.scss';
 
 interface MenuListProps {
