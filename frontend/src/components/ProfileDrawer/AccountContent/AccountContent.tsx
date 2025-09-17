@@ -1,8 +1,8 @@
 import React from 'react';
-import LoyaltyCard from '../LoyaltyCard/LoyaltyCard';
-import NotificationWidget from '../NotificationWidget/NotificationWidget';
-import QuickActions from '../QuickActions/QuickActions';
-import MenuSections from '../MenuSections/MenuSections';
+import LoyaltyCard from '../LoyaltyCard/LoyaltyCard.tsx';
+import NotificationWidget from '../NotificationWidget/NotificationWidget.tsx';
+import QuickActions from '../QuickActions/QuickActions.tsx';
+import MenuSections from '../MenuSections/MenuSections.tsx';
 import styles from './styles.module.scss';
 
 const AccountContent: React.FC = () => {
