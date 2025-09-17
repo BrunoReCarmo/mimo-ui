@@ -1,0 +1,102 @@
+// Profile Header Styles
+.profileHeader {
+  padding: 20px 16px;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.avatarSection {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.avatarContainer {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.avatarEditBtn {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 24px;
+  height: 24px;
+  background: #6b7280;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 2;
+  
+  &:hover {
+    background: #4b5563;
+  }
+}
+
+.avatar {
+  width: 64px;
+  height: 64px;
+  background: #bbfaf7;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0f766e;
+}
+
+.connections {
+  display: flex;
+  gap: 20px;
+}
+
+.followBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: none;
+  border: none;
+  cursor: default;
+  opacity: 0.6;
+}
+
+.followTotal {
+  font-size: 18px;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 2px 0;
+}
+
+.followTitle {
+  font-size: 12px;
+  color: #6b7280;
+  margin: 0;
+}
+
+.userName {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0 0 4px 0;
+}
+
+.userHandle {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 0;
+}
+
+// Responsive Design
+@media (max-width: 768px) {
+  .avatarSection {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+  
+  .connections {
+    justify-content: center;
+  }
+}
