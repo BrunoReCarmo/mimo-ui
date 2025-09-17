@@ -1,6 +1,6 @@
 import React from 'react';
-import SportMedals from '../SportMedals/SportMedals';
-import CasinoMedals from '../CasinoMedals/CasinoMedals';
+import SportMedals from '../SportMedals/SportMedals.tsx';
+import CasinoMedals from '../CasinoMedals/CasinoMedals.tsx';
 import styles from './styles.module.scss';
 
 const AchievementSection: React.FC = () => {
