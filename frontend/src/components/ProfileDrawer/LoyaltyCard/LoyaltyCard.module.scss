@@ -1,0 +1,91 @@
+// Loyalty Card Styles
+.section {
+  margin-bottom: 24px;
+  
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.sectionTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 12px;
+}
+
+.loyaltyCard {
+  padding: 0;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.loyaltyContent {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+}
+
+.loyaltyImage {
+  flex-shrink: 0;
+}
+
+.avatarPlaceholder {
+  width: 60px;
+  height: 60px;  
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6b7280;
+}
+
+.loyaltyDetails {
+  flex: 1;
+}
+
+.tierName {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0 0 4px 0;
+}
+
+.tierProgress {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 0;
+}
+
+.progressContainer {
+  flex-shrink: 0;
+}
+
+.circularProgress {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.progressCircle {
+  width: 48px;
+  height: 48px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.progressText {
+  font-size: 12px;
+  font-weight: 600;
+  color: #A46628;
+  position: relative;
+  z-index: 1;
+}
